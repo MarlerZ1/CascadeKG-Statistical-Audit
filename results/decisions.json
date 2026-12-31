@@ -1,0 +1,16 @@
+[
+    {
+        "failed_events": 16,
+        "counted": 3200,
+        "misses": 256,
+        "p_value": 5.80557252356347e-05,
+        "accepted": true
+    },
+    {
+        "failed_events": 17,
+        "counted": 3200,
+        "misses": 272,
+        "p_value": 0.00214030398979321,
+        "accepted": false
+    }
+]

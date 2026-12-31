@@ -1,0 +1,104 @@
+[
+    {
+        "target_misses": 0,
+        "counted": 16,
+        "found": 16,
+        "recall": 0.999999999375
+    },
+    {
+        "target_misses": 1,
+        "counted": 16,
+        "found": 15,
+        "recall": 0.937499999414062
+    },
+    {
+        "target_misses": 2,
+        "counted": 16,
+        "found": 14,
+        "recall": 0.874999999453125
+    },
+    {
+        "target_misses": 3,
+        "counted": 16,
+        "found": 13,
+        "recall": 0.812499999492187
+    },
+    {
+        "target_misses": 4,
+        "counted": 16,
+        "found": 12,
+        "recall": 0.74999999953125
+    },
+    {
+        "target_misses": 5,
+        "counted": 16,
+        "found": 11,
+        "recall": 0.687499999570312
+    },
+    {
+        "target_misses": 6,
+        "counted": 16,
+        "found": 10,
+        "recall": 0.624999999609375
+    },
+    {
+        "target_misses": 7,
+        "counted": 16,
+        "found": 9,
+        "recall": 0.562499999648437
+    },
+    {
+        "target_misses": 8,
+        "counted": 16,
+        "found": 8,
+        "recall": 0.4999999996875
+    },
+    {
+        "target_misses": 9,
+        "counted": 16,
+        "found": 7,
+        "recall": 0.437499999726563
+    },
+    {
+        "target_misses": 10,
+        "counted": 16,
+        "found": 6,
+        "recall": 0.374999999765625
+    },
+    {
+        "target_misses": 11,
+        "counted": 16,
+        "found": 5,
+        "recall": 0.312499999804688
+    },
+    {
+        "target_misses": 12,
+        "counted": 16,
+        "found": 4,
+        "recall": 0.24999999984375
+    },
+    {
+        "target_misses": 13,
+        "counted": 16,
+        "found": 3,
+        "recall": 0.187499999882812
+    },
+    {
+        "target_misses": 14,
+        "counted": 16,
+        "found": 2,
+        "recall": 0.124999999921875
+    },
+    {
+        "target_misses": 15,
+        "counted": 16,
+        "found": 1,
+        "recall": 0.0624999999609375
+    },
+    {
+        "target_misses": 16,
+        "counted": 16,
+        "found": 0,
+        "recall": 0.0
+    }
+]
